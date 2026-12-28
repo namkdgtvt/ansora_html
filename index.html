@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ansora – Bữa ăn tinh bột kháng tự nhiên</title>
   <meta name="description" content="Bữa ăn tinh bột kháng tự nhiên của ansora: thức uống bột hoà tan từ chuối xanh, đậu gà, muối hồng và nano curcumin. Chỉ cần nước nóng, khuấy đều là dùng ngay.">
-  <link rel="icon" type="image/svg+xml" href="assets/images/ansora-logo.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ansora – Bữa ăn tinh bột kháng tự nhiên">
+  <meta property="og:description" content="Thức uống bột hoà tan từ chuối xanh, đậu gà, muối hồng và nano curcumin. Rót nước nóng, khuấy đều là dùng ngay.">
+  <meta property="og:image" content="https://ansora.com.vn/assets/images/hop-va-goi-1600.jpg">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,7 +26,7 @@
       --shadow-sm:0 8px 20px rgba(31,92,62,0.10);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
     body {
       font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
@@ -38,10 +42,10 @@
     p  { font-size: 1.05rem; }
     a  { color: inherit; text-decoration: none; }
     a:hover { color: var(--green-700); }
-    img { max-width: 100%; display: block; }
+    img { max-width: 100%; height: auto; display: block; }
 
     .container { width: min(1180px, 92%); margin: 0 auto; }
-    section { padding: 96px 0; }
+    section { padding: 84px 0; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       background: var(--green-100); color: var(--green-700);
@@ -74,29 +78,29 @@
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--cream-2);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 116px; gap: 24px; position: relative; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; position: relative; }
     .nav-logo { display: flex; align-items: center; flex-shrink: 0; }
-    .nav-logo img { height: 92px; width: auto; }
+    .nav-logo img { height: 46px; width: auto; }
     .nav ul { display: flex; gap: 30px; list-style: none; font-weight: 800; font-size: 1.02rem; }
-    .nav ul a { padding: 6px 0; border-bottom: 2px solid transparent; }
+    .nav ul a { white-space: nowrap; padding: 6px 0; border-bottom: 2px solid transparent; }
     .nav ul a:hover { color: var(--green-900); border-color: var(--gold-500); }
     .nav-call { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--green-900); white-space: nowrap; flex-shrink: 0; }
     .nav-call .ico { width: 40px; height: 40px; border-radius: 50%; background: var(--green-100); color: var(--green-700); display: grid; place-items: center; flex-shrink: 0; }
     .nav-call .ico svg { width: 18px; height: 18px; }
     .nav-call small { display: block; font-size: .74rem; font-weight: 700; color: var(--ink-soft); }
     .nav-call b { font-size: 1.05rem; }
-    .menu-toggle { display: none; background: none; border: 0; font-size: 2rem; cursor: pointer; color: var(--ink); }
+    .menu-toggle { display: none; width: 44px; height: 44px; margin-right: -8px; background: none; border: 0; font-size: 1.8rem; line-height: 1; cursor: pointer; color: var(--ink); }
 
     /* ===== Hero ===== */
     .hero {
-      padding: 72px 0 96px;
+      padding: 56px 0 72px;
       background:
         radial-gradient(circle at 88% 8%, var(--gold-100) 0, transparent 42%),
         radial-gradient(circle at 6% 96%, var(--green-100) 0, transparent 38%),
         var(--cream);
       overflow: hidden;
     }
-    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+    .hero-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 48px; align-items: center; }
     .hero h1 em { font-style: normal; color: var(--gold-600); }
     .hero .lead { margin: 22px 0 34px; text-align: left; font-size: 1.2rem; max-width: 560px; }
     .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
@@ -108,32 +112,11 @@
     }
     .badge svg { width: 16px; height: 16px; color: var(--gold-600); flex-shrink: 0; }
 
-    .hero-visual { position: relative; display: grid; place-items: center; min-height: 480px; }
-    .hero-blob {
-      position: absolute; inset: 0; margin: auto;
-      width: 88%; aspect-ratio: 1; border-radius: 44% 56% 52% 48% / 54% 42% 58% 46%;
-      background: linear-gradient(135deg, var(--gold-100), var(--green-100));
-      opacity: .9;
-    }
+    .hero-visual { position: relative; display: grid; place-items: center; }
     .hero-photo {
-      position: relative; width: 100%; max-width: 440px; border-radius: 28px; overflow: hidden;
+      position: relative; width: 100%; border-radius: 28px; overflow: hidden;
       box-shadow: var(--shadow); border: 6px solid var(--white);
     }
-    .float-chip {
-      position: absolute; background: var(--white); border-radius: 18px; padding: 13px 18px;
-      box-shadow: var(--shadow-sm); font-weight: 800; font-size: .96rem; display: flex; gap: 9px; align-items: center;
-      color: var(--green-900);
-    }
-    .float-chip svg { width: 18px; height: 18px; color: var(--gold-600); flex-shrink: 0; }
-    .chip-1 { top: 4%; left: -2%; }
-    .chip-2 { bottom: 6%; right: -2%; }
-
-    /* ===== Thanh số liệu ===== */
-    .stats { background: var(--green-900); color: var(--white); padding: 40px 0; }
-    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
-    .stat b { display: block; font-family: 'Manrope', sans-serif; font-size: 2.3rem; font-weight: 800; line-height: 1.1; color: var(--gold-500); }
-    .stat span { font-size: 1.02rem; font-weight: 600; opacity: .92; }
-
     /* ===== Giới thiệu / thương hiệu ===== */
     .brand { background: var(--white); }
     .brand-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: center; }
@@ -143,7 +126,7 @@
       background: radial-gradient(circle, var(--gold-100) 0%, transparent 70%);
       opacity: .8;
     }
-    .brand-mark img { position: relative; width: 100%; max-width: 340px; }
+    .brand-mark img { position: relative; width: 100%; max-width: 300px; height: auto; }
     .brand h2 { margin-bottom: 18px; }
     .brand p { color: var(--ink-soft); font-size: 1.08rem; }
     .brand p + p { margin-top: 14px; }
@@ -235,8 +218,11 @@
       display: flex; justify-content: space-between; align-items: center; gap: 16px; color: var(--green-900);
     }
     summary::-webkit-details-marker { display: none; }
-    .plus { width: 28px; height: 28px; border-radius: 50%; background: var(--green-100); color: var(--green-700); display: grid; place-items: center; flex-shrink: 0; font-size: 1.3rem; font-weight: 900; line-height: 1; }
+    .plus { position: relative; width: 28px; height: 28px; border-radius: 50%; background: var(--green-100); color: var(--green-700); flex-shrink: 0; }
+    .plus::before, .plus::after { content: ""; position: absolute; inset: 0; margin: auto; width: 12px; height: 2.5px; border-radius: 2px; background: currentColor; }
+    .plus::after { transform: rotate(90deg); }
     details[open] .plus { background: var(--gold-500); color: var(--ink); }
+    details[open] .plus::after { display: none; }
     details p { margin-top: 14px; color: var(--ink-soft); }
 
     /* ===== CTA liên hệ ===== */
@@ -262,7 +248,7 @@
     footer { background: var(--cream-2); color: var(--ink); padding: 64px 0 28px; margin-top: 0; border-top: 1px solid rgba(31,92,62,.1); }
     .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; }
     .foot-logo { text-align: center; }
-    .foot-logo img { height: 144px; width: auto; margin: 0 auto 12px; }
+    .foot-logo img { height: 76px; width: auto; margin: 0 auto 18px; }
     footer p, footer li { font-size: 1.02rem; color: var(--ink-soft); }
     footer h4 { font-family: 'Manrope', sans-serif; font-size: 1.15rem; font-weight: 800; margin-bottom: 14px; color: var(--green-900); }
     footer ul { list-style: none; display: grid; gap: 10px; }
@@ -271,30 +257,118 @@
     .foot-row svg { width: 16px; height: 16px; margin-top: 3px; flex-shrink: 0; color: var(--green-700); }
     .copy { border-top: 1px solid rgba(31,92,62,.14); margin-top: 48px; padding-top: 22px; text-align: center; font-size: .95rem; color: var(--ink-soft); }
 
+    /* ===== Thanh gọi / Zalo cố định trên điện thoại ===== */
+    .order-bar { display: none; }
+
     /* ===== Responsive ===== */
     @media (max-width: 1000px) {
       .trust-grid { grid-template-columns: 1fr 1fr; }
-      .stats-grid { grid-template-columns: 1fr 1fr; }
       .foot-grid { grid-template-columns: 1fr 1fr; }
-      .steps { grid-template-columns: 1fr; }
     }
-    @media (max-width: 800px) {
-      section { padding: 72px 0; }
+    @media (max-width: 960px) {
+      html { scroll-padding-top: 64px; }
+      body { font-size: 16px; }
+      section { padding: 48px 0; }
+      .eyebrow { font-size: .78rem; padding: 6px 13px; margin-bottom: 12px; }
+      .lead { font-size: 1.02rem; }
+
+      .nav { height: 64px; gap: 8px; }
+      .nav-logo img { height: 40px; }
       .nav ul { display: none; }
-      .nav-call b { display: none; }
+      .nav-call { margin-left: auto; }
+      .nav-call small { display: none; }
+      .nav-call .ico { width: 34px; height: 34px; }
       .menu-toggle { display: block; }
       .nav.open ul {
-        display: grid; position: absolute; top: 116px; left: -4.5vw; right: -4.5vw;
-        background: var(--cream); padding: 24px 5%; gap: 18px; border-bottom: 1px solid var(--cream-2);
+        display: grid; position: absolute; top: 64px; left: -4.5vw; right: -4.5vw;
+        background: var(--cream); padding: 8px 5% 14px; gap: 0; border-bottom: 1px solid var(--cream-2);
       }
-      .hero-grid, .brand-grid, .ing-grid, .nutri-grid { grid-template-columns: 1fr; }
-      .hero-visual { min-height: 420px; order: -1; }
-      .prod-single { grid-template-columns: 1fr; }
-      .trust-grid { grid-template-columns: 1fr; }
-      .cta { padding: 56px 24px; }
-      .foot-grid { grid-template-columns: 1fr; }
-      .nav-logo img { height: 48px; }
-      body { font-size: 16px; }
+      .nav.open ul a { display: block; padding: 11px 0; }
+
+      /* chữ và nút đặt hàng lên trước, ảnh theo sau */
+      .hero { padding: 28px 0 40px; }
+      .hero-grid, .brand-grid, .ing-grid, .nutri-grid, .prod-single { grid-template-columns: 1fr; }
+      .hero-grid { gap: 26px; }
+      .hero h1 { font-size: clamp(2rem, 9.2vw, 2.6rem); }
+      .hero .lead { font-size: 1.02rem; margin: 14px 0 20px; }
+      .hero-actions { gap: 10px; flex-wrap: nowrap; }
+      .hero-actions .btn { flex: 1 1 auto; justify-content: center; padding: 14px 12px; font-size: .95rem; white-space: nowrap; }
+      .hero-badges { gap: 6px; margin-top: 16px; }
+      .badge { padding: 5px 10px; font-size: .78rem; gap: 5px; }
+      .badge svg { width: 13px; height: 13px; }
+      .hero-photo { border-width: 4px; border-radius: 22px; }
+
+      .brand-grid { gap: 20px; }
+      .brand-mark { padding: 8px; }
+      .brand-mark img { max-width: 180px; }
+      .brand h2 { margin-bottom: 12px; }
+      .brand p { font-size: 1rem; }
+      .brand p + p { margin-top: 10px; }
+
+      .ing-grid { gap: 20px; }
+      .ing-list { grid-template-columns: 1fr; gap: 10px; margin-top: 20px; }
+      .ing-item { display: grid; grid-template-columns: 52px 1fr; column-gap: 14px; padding: 12px 14px; align-items: center; }
+      .ing-item .ico { width: 52px; height: 52px; margin: 0; grid-row: 1 / 3; }
+      .ing-item .ico svg { width: 36px; height: 36px; }
+      .ing-item h3 { font-size: 1.05rem; margin: 0; align-self: end; }
+      .ing-item p { font-size: .92rem; line-height: 1.45; align-self: start; }
+      .info-panel { padding: 22px 20px; }
+      .info-panel h3 { margin-bottom: 14px; }
+      .info-row { padding: 11px 0; }
+
+      .steps { grid-template-columns: 1fr; gap: 18px; margin-top: 26px; }
+      .step { display: grid; grid-template-columns: 48px 1fr; column-gap: 16px; text-align: left; padding: 0; }
+      .step .num { width: 48px; height: 48px; font-size: 1.3rem; margin: 0; grid-row: 1 / 3; box-shadow: none; }
+      .step h3 { font-size: 1.1rem; margin-bottom: 2px; }
+      .step p { font-size: .96rem; }
+
+      .prod-single { margin-top: 26px; }
+      .prod-single .photo { padding: 0; }
+      .prod-single .photo img { border-radius: 0; }
+      .prod-body { padding: 22px 20px 26px; gap: 12px; }
+      .prod-body h3 { font-size: 1.4rem; }
+      .prod-body .desc { font-size: 1rem; }
+      .prod-actions .btn { flex: 1; justify-content: center; }
+
+      .nutri-grid { gap: 26px; }
+      .nutri-card { padding: 24px 22px; }
+      .nutri-card .ico { width: 46px; height: 46px; margin-bottom: 14px; }
+      .nutri-card .ico svg { width: 24px; height: 24px; }
+
+      .trust-grid { grid-template-columns: 1fr; gap: 10px; margin-top: 26px; }
+      .trust-card { display: grid; grid-template-columns: 42px 1fr; column-gap: 14px; padding: 14px 16px; }
+      .trust-card .ico { width: 42px; height: 42px; margin: 0; grid-row: 1 / 3; }
+      .trust-card h3 { margin-bottom: 2px; }
+
+      .faq { margin-top: 26px; gap: 10px; }
+      details { padding: 15px 18px; border-radius: 16px; }
+      summary { font-size: 1.03rem; }
+      details p { margin-top: 10px; }
+
+      .cta-section { padding-top: 0; }
+      .cta { padding: 34px 18px; border-radius: 28px; }
+      .cta p.lead { margin-bottom: 22px; }
+      .contact-row { flex-direction: column; gap: 10px; }
+      .contact-pill { padding: 8px 18px 8px 8px; }
+      .contact-pill .ico { width: 44px; height: 44px; }
+      .contact-pill .txt b { font-size: 1.02rem; }
+
+      footer { padding: 36px 0 92px; }
+      .foot-grid { grid-template-columns: 1fr 1fr; gap: 24px 20px; }
+      .foot-grid > :first-child, .foot-grid > :last-child { grid-column: 1 / -1; }
+      .foot-logo img { height: 60px; margin-bottom: 12px; }
+      footer p, footer li { font-size: .95rem; }
+      .foot-grid > :first-child p { text-align: center; }
+      .copy { margin-top: 26px; padding-top: 18px; font-size: .85rem; }
+
+      .order-bar {
+        position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--cream); border-top: 1px solid var(--cream-2);
+        transform: translateY(100%); visibility: hidden; transition: transform .2s, visibility .2s;
+      }
+      .order-bar.show { transform: none; visibility: visible; }
+      .order-bar .btn { justify-content: center; padding: 11px 12px; box-shadow: none; }
+      .order-bar .btn:hover { transform: none; }
     }
   </style>
 </head>
@@ -303,19 +377,20 @@
   <!-- ===== HEADER ===== -->
   <header>
     <div class="container nav" id="nav">
-      <a class="nav-logo" href="#top"><img src="assets/images/ansora-logo.svg" alt="ansora"></a>
+      <a class="nav-logo" href="#top"><img src="assets/images/ansora-logo.webp" alt="ansora" width="720" height="288"></a>
       <ul>
         <li><a href="#gioi-thieu">Giới thiệu</a></li>
         <li><a href="#thanh-phan">Thành phần</a></li>
         <li><a href="#cach-dung">Cách dùng</a></li>
         <li><a href="#san-pham">Sản phẩm</a></li>
         <li><a href="#faq">Hỏi đáp</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
       </ul>
       <a class="nav-call" href="tel:0967868747">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
         <span><small>Hotline tư vấn</small><b>0967 868 747</b></span>
       </a>
-      <button class="menu-toggle" aria-label="Mở menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
     </div>
   </header>
 
@@ -329,8 +404,8 @@
         </span>
         <h1>Bữa ăn tinh bột<br>kháng <em>tự nhiên</em></h1>
         <p class="lead">Thức uống bột hoà tan từ chuối xanh, đậu gà, muối hồng và nano curcumin. Chỉ cần cho bột vào cốc, rót nước nóng, khuấy đều là có ngay một bữa ăn nhẹ ấm nóng, tiện lợi cho cả gia đình.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#lien-he">
+        <div class="hero-actions" id="hero-actions">
+          <a class="btn btn-primary" href="tel:0967868747">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             Liên hệ đặt hàng
           </a>
@@ -343,38 +418,24 @@
         </div>
       </div>
       <div class="hero-visual">
-        <div class="hero-blob"></div>
         <div class="hero-photo">
-          <img src="assets/images/natural-meal.jpg" alt="Hộp Bữa ăn tinh bột kháng tự nhiên ansora">
+          <img src="assets/images/hop-va-goi-1600.webp" srcset="assets/images/hop-va-goi-900.webp 900w, assets/images/hop-va-goi-1600.webp 1600w" sizes="(max-width: 960px) 92vw, 620px" alt="Hộp Natural Meal và hai gói 20g của ansora" width="1600" height="1120" fetchpriority="high">
         </div>
-        <div class="float-chip chip-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a9 9 0 0 0-9 9c0 3.5 2 6 4 7.5V21h10v-2.5c2-1.5 4-4 4-7.5a9 9 0 0 0-9-9z"/></svg>Nước nóng 60–70°C</div>
-        <div class="float-chip chip-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3"/></svg>Hộp 10 gói x 20g</div>
       </div>
     </div>
   </section>
-
-  <!-- ===== SỐ LIỆU ===== -->
-  <div class="stats">
-    <div class="container stats-grid">
-      <div class="stat"><b>4</b><span>thành phần tự nhiên</span></div>
-      <div class="stat"><b>20g</b><span>mỗi gói tiện lợi</span></div>
-      <div class="stat"><b>6+</b><span>phù hợp từ 6 tuổi</span></div>
-      <div class="stat"><b>100%</b><span>nguyên liệu thuần Việt</span></div>
-    </div>
-  </div>
 
   <!-- ===== GIỚI THIỆU / THƯƠNG HIỆU ===== -->
   <section class="brand" id="gioi-thieu">
     <div class="container brand-grid">
       <div class="brand-mark">
-        <img src="assets/images/ansora-logo.svg" alt="Logo ansora">
+        <img src="assets/images/ansora-logo.webp" alt="Logo ansora" width="720" height="288" loading="lazy">
       </div>
       <div>
         <span class="eyebrow">Về ansora</span>
         <h2>Một bầu trời tương lai tốt lành</h2>
         <p>Tên gọi <strong>“ansora”</strong> được ghép từ hai từ: <strong>“an”</strong> — mang ý nghĩa an lành, bình an, an lạc, tượng trưng cho những điều tốt đẹp; và <strong>“sora”</strong> — tiếng Nhật nghĩa là bầu trời.</p>
         <p>Ghép lại, ansora mang ý nghĩa một bầu trời tương lai đầy đủ sự tốt lành mà chúng tôi hướng tới, cho cả sức khỏe, tinh thần và trí tuệ.</p>
-        <p>Sản phẩm đầu tiên của ansora — <strong>Bữa ăn tinh bột kháng tự nhiên</strong> — được sản xuất tại Việt Nam từ nguyên liệu thuần Việt.</p>
       </div>
     </div>
   </section>
@@ -385,7 +446,7 @@
       <div>
         <span class="eyebrow">Thành phần</span>
         <h2>4 nguyên liệu tự nhiên, không cầu kỳ</h2>
-        <p class="lead" style="margin:0;">Công thức đơn giản, dễ nhận biết — mỗi gói bột đều được pha chế từ những nguyên liệu quen thuộc trong bữa ăn của người Việt.</p>
+        <p class="lead" style="margin:16px 0 0;">Công thức đơn giản, dễ nhận biết — mỗi gói bột đều được pha chế từ những nguyên liệu quen thuộc trong bữa ăn của người Việt.</p>
         <div class="ing-list">
           <div class="ing-item">
             <div class="ico"><svg viewBox="0 0 64 64"><path d="M15,50 C9,36 12,22 24,13 C31,8 39,6 45,8 C46,11 43,14 38,16 C28,20 20,28 18,38 C17,43 18,47 21,50 C19,52 16,52 15,50 Z" fill="#5B9A46" stroke="#3F6E30" stroke-width="1.2" stroke-linejoin="round"/><path d="M22,15 C30,10 38,8 44,9" fill="none" stroke="#8CC36F" stroke-width="2.5" stroke-linecap="round" opacity=".8"/><ellipse cx="45.5" cy="8.5" rx="3.4" ry="2.6" fill="#7A5233" transform="rotate(35 45.5 8.5)"/></svg></div>
@@ -400,7 +461,7 @@
           <div class="ing-item">
             <div class="ico"><svg viewBox="0 0 64 64"><polygon points="32,8 46,20 42,40 32,56 22,40 18,20" fill="#EFB3AC" stroke="#D98C82" stroke-width="1.5" stroke-linejoin="round"/><polygon points="32,8 46,20 32,26 18,20" fill="#F6CAC4" stroke="#D98C82" stroke-width="1.5" stroke-linejoin="round"/><polygon points="32,26 46,20 42,40 32,56" fill="#E49F97" stroke="#D98C82" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
             <h3>Muối hồng</h3>
-            <p>Muối hồng Himalaya, dùng với lượng nhỏ để cân bằng hương vị.</p>
+            <p>Dùng với lượng nhỏ để cân bằng hương vị.</p>
           </div>
           <div class="ing-item">
             <div class="ico"><svg viewBox="0 0 64 64"><circle cx="30" cy="34" r="16" fill="#E5893A" stroke="#C06B22" stroke-width="1.5"/><circle cx="30" cy="34" r="10.5" fill="#F2A93B"/><circle cx="30" cy="34" r="5" fill="#F7C05F"/><circle cx="49" cy="16" r="2.2" fill="#DB8B1F"/><circle cx="55" cy="26" r="1.6" fill="#DB8B1F"/><circle cx="47" cy="27" r="1.3" fill="#DB8B1F"/></svg></div>
@@ -469,7 +530,7 @@
       </div>
       <div class="prod-single">
         <div class="photo">
-          <img src="assets/images/natural-meal.jpg" alt="Bữa ăn tinh bột kháng tự nhiên ansora">
+          <img src="assets/images/hop-1600.webp" srcset="assets/images/hop-900.webp 900w, assets/images/hop-1600.webp 1600w" sizes="(max-width: 960px) 92vw, 530px" alt="Hộp Natural Meal 10 gói của ansora" width="1600" height="1120" loading="lazy">
         </div>
         <div class="prod-body">
           <span class="prod-tag">Sản phẩm hiện có</span>
@@ -480,7 +541,7 @@
             <div><b>Từ 6 tuổi</b><span>trở lên</span></div>
           </div>
           <div class="prod-actions">
-            <a class="btn btn-primary" href="#lien-he">
+            <a class="btn btn-primary" href="tel:0967868747">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
               Liên hệ đặt hàng
             </a>
@@ -553,27 +614,19 @@
       </div>
       <div class="faq">
         <details open>
-          <summary>Sản phẩm phù hợp với ai?<span class="plus">+</span></summary>
+          <summary>Sản phẩm phù hợp với ai?<span class="plus" aria-hidden="true"></span></summary>
           <p>Sản phẩm phù hợp cho người từ 6 tuổi trở lên, dùng được cho cả gia đình.</p>
         </details>
         <details>
-          <summary>Cách pha như thế nào?<span class="plus">+</span></summary>
-          <p>Pha 1 gói (tương đương 20g) với 150ml nước nóng 60–70°C, khuấy đều đến khi sản phẩm tan hoàn toàn.</p>
-        </details>
-        <details>
-          <summary>Ai không nên dùng sản phẩm?<span class="plus">+</span></summary>
+          <summary>Ai không nên dùng sản phẩm?<span class="plus" aria-hidden="true"></span></summary>
           <p>Không dùng cho người dị ứng với bất kỳ thành phần nào của sản phẩm. Vì pha bằng nước nóng, cần tránh xa tầm tay trẻ em trong lúc pha chế.</p>
         </details>
         <details>
-          <summary>Bảo quản sản phẩm như thế nào?<span class="plus">+</span></summary>
-          <p>Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.</p>
-        </details>
-        <details>
-          <summary>Sản phẩm có nguồn gốc từ đâu?<span class="plus">+</span></summary>
+          <summary>Sản phẩm có nguồn gốc từ đâu?<span class="plus" aria-hidden="true"></span></summary>
           <p>Sản phẩm được sản xuất tại Việt Nam từ nguyên liệu thuần Việt. Đơn vị chịu trách nhiệm sản xuất: Công ty TNHH Thực phẩm Green Delights. Phân phối độc quyền bởi Công ty TNHH ansora.</p>
         </details>
         <details>
-          <summary>Làm sao để đặt hàng?<span class="plus">+</span></summary>
+          <summary>Làm sao để đặt hàng?<span class="plus" aria-hidden="true"></span></summary>
           <p>Vui lòng liên hệ hotline 0967 868 747 hoặc email ansora.co.ltd@gmail.com để được tư vấn và đặt hàng.</p>
         </details>
       </div>
@@ -609,7 +662,7 @@
     <div class="container">
       <div class="foot-grid">
         <div>
-          <div class="foot-logo"><img src="assets/images/ansora-logo.svg" alt="ansora"></div>
+          <div class="foot-logo"><img src="assets/images/ansora-logo.webp" alt="ansora" width="720" height="288" loading="lazy"></div>
           <p>Bữa ăn tinh bột kháng tự nhiên — thức uống bột hoà tan tiện lợi từ nguyên liệu thuần Việt.</p>
         </div>
         <div>
@@ -637,5 +690,32 @@
     </div>
   </footer>
 
+  <div class="order-bar" id="order-bar">
+    <a class="btn btn-outline" href="tel:0967868747"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Gọi ngay</a>
+    <a class="btn btn-primary" href="https://zalo.me/0967868747"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-11.78 7.83L3 21l1.67-6.22A8.5 8.5 0 1 1 21 11.5z"/></svg>Nhắn Zalo</a>
+  </div>
+
+  <script>
+    // Menu trên điện thoại: mở, và tự đóng khi chọn một mục
+    var nav = document.getElementById('nav'), toggle = nav.querySelector('.menu-toggle');
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    }
+    toggle.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+    nav.querySelector('ul').addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+
+    // Máy tính thường không gọi điện được: nút đặt hàng đưa tới phần liên hệ
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches && innerWidth > 960) {
+      document.querySelectorAll('a.btn-primary[href^="tel:"]').forEach(function (a) { a.setAttribute('href', '#lien-he'); });
+    }
+
+    // Hiện thanh Gọi / Zalo khi nút ở đầu trang đã cuộn qua
+    new IntersectionObserver(function (entries) {
+      var e = entries[entries.length - 1];
+      document.getElementById('order-bar').classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < innerHeight / 2);
+    }, { rootMargin: '-64px 0px 0px' }).observe(document.getElementById('hero-actions'));
+  </script>
 </body>
 </html>
