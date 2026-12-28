@@ -2,3 +2,6 @@
 # Không push lên vì repo này là public — đã copy bản tối ưu cần dùng
 # sang assets/images/ rồi.
 Docs/
+
+# Bản nháp, nguồn vẽ hình sản phẩm, ghi chú: chỉ để trên máy, không phải file của website
+design/
